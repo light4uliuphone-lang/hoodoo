@@ -1,82 +1,228 @@
 ---
 layout: default
-title: "大地魔法：來自土地的靈性恩賜 (實體) - 歐比路老師"
-description: "探索歐比路老師的大地魔法實體課程。打破藥草限制，深入研究15種塵土與場域的魔法運用、進入場域的獻祭儀式與藥草策略搭配。建立與土地、場域與靈性力量的深層同盟。"
+title: "大地魔法：來自土地的靈性恩賜（實體）｜靈火巫境"
+description: "歐比路老師的大地魔法實體課程。打破藥草限制，深入 15 種塵土與場域的魔法運用、進入場域的獻祭儀式，以及場域與藥草的策略搭配。2027/01/09（六）14:00–16:00。"
 permalink: /courses/course-020/
 ---
 
-<div class="container" style="padding: 3rem 0;">
-    <a href="/course/" class="back-link">← 返回課程中心</a>
+<style>
+  /* ===== 大地魔法 course-020（eg- 前綴）深土棕＋苔綠＋古金＋米白 ===== */
+  .eg { --eg-ink:#2a2118; --eg-paper:#f5efe2; --eg-paper2:#ebe2cf; --eg-dark:#1f1810; --eg-dark2:#2f2317;
+        --eg-moss:#4a5a2f; --eg-gold:#c9973f; --eg-gold-soft:#ead5a6; --eg-red:#8c3b2e;
+        color:var(--eg-ink); line-height:1.9; font-size:1rem; }
+  .eg * { box-sizing:border-box; }
+  .eg .wrap { max-width:860px; margin:0 auto; }
+  .eg-sec { padding:3.2rem 1.25rem; }
+  .eg h2.sec { font-size:1.5rem; margin:0 0 1.2rem; letter-spacing:.06em; color:var(--eg-ink); line-height:1.5; }
+  .eg .eyebrow { display:inline-block; font-size:.85rem; letter-spacing:.4em; color:var(--eg-moss);
+                 border-bottom:1px solid var(--eg-moss); padding-bottom:.3rem; margin-bottom:1rem; }
+  .eg p { margin:0 0 1rem; }
+  .eg-cta { display:inline-block; background:var(--eg-gold); color:#1f1810 !important; text-decoration:none;
+            padding:.95rem 2.6rem; border-radius:4px; font-weight:700; letter-spacing:.15em;
+            box-shadow:0 4px 14px rgba(201,151,63,.35); transition:transform .15s ease; }
+  .eg-cta.ghost { background:transparent; color:var(--eg-gold-soft) !important; border:1px solid rgba(234,213,166,.6); box-shadow:none; }
+  .eg-cta:hover { transform:translateY(-2px); }
+  @media (prefers-reduced-motion: reduce){ .eg-cta{transition:none} .eg-cta:hover{transform:none} }
 
-    <div class="course-detail-header">
-        <h1>{{ page.title | split: " - " | first }}</h1>
-        <div class="meta">
-            <span>🌍 大地與場域</span>
-            <span>🏺 胡督傳統</span>
-            <span>🆕 首開特惠</span>
-            <span>👨‍🏫 歐比路老師</span>
-        </div>
+  /* Hero */
+  .eg-hero { color:#f1e9da; text-align:center; padding:5rem 1.25rem 4rem;
+             background:radial-gradient(circle at 50% 25%, #4a5a2f, #2f2317 55%, #1a1109 100%); }
+  .eg-hero .back { display:inline-block; color:var(--eg-gold-soft); font-size:.9rem; text-decoration:none; margin-bottom:1.6rem; }
+  .eg-hero .eyebrow { color:var(--eg-gold-soft); border-color:var(--eg-gold-soft); }
+  .eg-hero h1 { font-size:clamp(1.9rem,5.4vw,2.8rem); margin:.8rem 0; color:#fff; letter-spacing:.1em; line-height:1.5; }
+  .eg-hero .sub { max-width:32em; margin:1rem auto; color:var(--eg-gold-soft); font-size:1.08rem; }
+  .eg-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:.6rem 1.2rem; margin:1.4rem 0 1.8rem; }
+  .eg-chips span { border:1px solid rgba(201,151,63,.55); border-radius:999px; padding:.4rem 1.2rem; font-size:.95rem; letter-spacing:.04em; }
+  .eg-hero .btns { display:flex; flex-wrap:wrap; justify-content:center; gap:.8rem; }
+  /* 為什麼 */
+  .eg-why { background:var(--eg-paper); }
+  .eg-note { background:var(--eg-paper2); border-left:4px solid var(--eg-gold); padding:1rem 1.3rem; border-radius:0 6px 6px 0; color:#4a3d2e; }
+  /* 課程在教什麼 */
+  .eg-what { background:var(--eg-dark2); color:#e8dfce; }
+  .eg-what h2.sec { color:#fff; }
+  .eg-what .eyebrow { color:var(--eg-gold-soft); border-color:var(--eg-gold-soft); }
+  .eg-what strong { color:var(--eg-gold-soft); }
+  /* 大綱 */
+  .eg-syl { background:var(--eg-paper); }
+  .eg-units { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin-top:1.4rem; }
+  .eg-unit { background:#fff; border:1px solid #ddd0b8; border-radius:10px; padding:1.4rem 1.4rem; }
+  .eg-unit .n { font-size:1.8rem; font-weight:700; color:var(--eg-moss); line-height:1.2; }
+  .eg-unit h3 { margin:.3rem 0 .4rem; color:var(--eg-ink); font-size:1.1rem; }
+  .eg-unit p { margin:0; font-size:.95rem; color:#4a3d2e; }
+  .eg-warn { margin-top:1.2rem; background:#fbf3ee; border-left:4px solid var(--eg-red); border-radius:0 6px 6px 0; padding:.9rem 1.2rem; font-size:.95rem; color:#5a3228; }
+  /* 講師 */
+  .eg-teacher { background:var(--eg-paper2); }
+  .eg-teacher-box { max-width:720px; margin:0 auto; }
+  .eg-teacher h3 { margin:0 0 .3rem; font-size:1.4rem; color:var(--eg-moss); }
+  .eg-teacher .role { color:#1a5f5f; font-size:.92rem; margin:0 0 1rem; }
+  /* 費用 */
+  .eg-fee { background:var(--eg-paper); }
+  .eg-plans { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin-top:1.4rem; }
+  .eg-plan { background:#fff; border:1px solid #ddd0b8; border-radius:12px; padding:1.6rem 1.4rem; text-align:center; }
+  .eg-plan.hot { border:2px solid var(--eg-gold); }
+  .eg-plan .tag { display:inline-block; font-size:.82rem; letter-spacing:.15em; color:#fff; background:var(--eg-moss); border-radius:999px; padding:.15rem .9rem; }
+  .eg-plan.hot .tag { background:var(--eg-red); }
+  .eg-plan .amt { font-size:2rem; font-weight:700; color:var(--eg-ink); margin:.5rem 0 .2rem; line-height:1.3; }
+  .eg-plan p { margin:0; font-size:.93rem; color:#5a4d3c; }
+  .eg-info { margin-top:1.4rem; background:#fff; border:1px solid #ddd0b8; border-radius:10px; padding:1.2rem 1.5rem; }
+  .eg-info p { margin:.3rem 0; font-size:.97rem; }
+  /* FAQ */
+  .eg-faq { background:var(--eg-paper2); }
+  .eg-faq details { background:#fff; border:1px solid #ddd0b8; border-radius:8px; margin-bottom:.8rem; padding:.2rem 1.2rem; }
+  .eg-faq summary { cursor:pointer; padding:.9rem 0; font-weight:700; }
+  .eg-faq details p { margin:0 0 1rem; font-size:.96rem; color:#3d3225; }
+  /* 報名 */
+  .eg-signup { background:var(--eg-dark); color:#e8dfce; text-align:center; }
+  .eg-signup h2.sec { color:#fff; }
+  .eg-signup a { color:var(--eg-gold-soft); }
+  .eg-way { max-width:620px; margin:0 auto 1.4rem; text-align:left; background:rgba(255,255,255,.05); border:1px solid rgba(201,151,63,.35); border-radius:10px; padding:1.2rem 1.5rem; }
+  .eg-way p { margin:.3rem 0; font-size:.96rem; }
+  .eg-way b { color:var(--eg-gold-soft); }
+  .eg .eg-legal { font-size:.85rem; color:#b9ad98; max-width:40em; margin:1.6rem auto 0; }
+  @media (max-width:720px){
+    .eg-units, .eg-plans { grid-template-columns:1fr; }
+  }
+</style>
+
+<div class="eg">
+  <!-- Hero -->
+  <header class="eg-hero">
+    <a href="/course/" class="back">← 返回課程中心</a>
+    <div class="wrap">
+      <span class="eyebrow">胡 督 傳 統 ・ 大 地 與 場 域</span>
+      <h1>大地魔法：來自土地的靈性恩賜</h1>
+      <p class="sub">除了藥草，來自大地的恩惠還有什麼？<br>真正的魔法，有時就在你腳下。</p>
+      <div class="eg-chips">
+        <span>🌍 實體面授</span>
+        <span>📅 2027/01/09（六）14:00–16:00</span>
+        <span>💰 早鳥 NT$ 3,500</span>
+        <span>⏰ 報名截止 2027/01/04</span>
+      </div>
+      <div class="btns">
+        <a href="#syllabus" class="eg-cta ghost">看課程大綱</a>
+        <a href="#signup" class="eg-cta">我要報名 →</a>
+      </div>
     </div>
+  </header>
 
-    <div class="course-detail-content">
-        <h2>課程概述</h2>
-        <p>大家有想過嗎？除了魔法藥草之外，來自「大地」的恩惠，還有什麼？或許有些人會想到礦石與水晶，但在胡督魔法中，真正承載大地力量的，往往是我們腳下最容易忽略之物——<strong>「塵土與場域」</strong>。</p>
-        <p>有時候，真正的魔法不在遠方，而在你腳下。這也是我一直很想開設這門課的原因。有些塵土來自商業繁盛之地；有些來自十字路口；有些則來自人群長期聚集之處。當一個地方長時間累積情感、欲望、交易、死亡、祈禱與記憶後，便可能逐漸形成某種「力量交會場域」，而塵土，則成為這股力量的載體。</p>
-
-        <h2>課程詳情</h2>
-        <p>《大地魔法：來自土地的靈性恩賜》是一門理解「土地、場域與靈性力量」如何運用於魔法工作中的實用課程。</p>
-        <p>課程將從塵土、場域與靈性力量的關係開始，進一步介紹如何與場域交換、取得允許與建立連結，並解析不同場域的力量特性與實務應用方式。最後，也會帶大家理解場域與藥草之間，如何形成魔法策略上的搭配與運用。</p>
-
-        <h2>課程大綱</h2>
-        <div class="syllabus-grid">
-            <ol>
-                <li><strong>理論與世界觀：</strong>祖先、大地母親、場域的整合觀點</li>
-                <li><strong>實務運用：</strong>介紹常見 15 種塵土與場域的魔法運用</li>
-                <li><strong>儀式技術：</strong>進入場域及取得塵土的獻祭儀式</li>
-                <li><strong>策略搭接：</strong>介紹常見 15 種塵土與場域的對應魔法藥草</li>
-            </ol>
-            <p style="font-size: 0.95rem; color: #777; background: #fff8f5; padding: 10px; border-left: 3px solid #ff9800; border-radius: 4px;">
-                ⚠️ <strong>備註：</strong>本次課程不包含墳場相關場域介紹。若對此類主題有興趣者，請另洽四月老師。
-            </p>
-        </div>
-
-        <h2>課程資訊</h2>
-        <div class="course-info-box">
-            <p><strong>⏰ 上課時間：</strong>7/11 (六) 14:00-16:00</p>
-            <p><strong>🌐 授課方式：</strong>實體面授課程</p>
-            <p><strong>💰 課程價格：</strong>首開特惠價 <strong>2,800元</strong>（原價：4,500元 | 之後早鳥價：3,000元）</p>
-            <p><strong>⌛ 報名截止：</strong>7/06 截止報名</p>
-            <p><strong>👨‍🏫 講師：</strong>歐比路老師</p>
-        </div>
-
-        <h2>講師介紹</h2>
-        <div class="teacher-info">
-            <h3>歐比路老師</h3>
-            <p>研究兒童青少年精神醫學領域時，接觸靈性領域。並在與祖靈相遇的過程中，獲得靈性啟發，開始學習魔法咒術。早上是位熱愛統計學的工程師，晚上則變成鑽研咒術的魔法工作者。喜愛以心理動力觀點詮釋魔法，擅長策略性整合有限資源，獲得最佳化魔法效益。認為現實策略與魔法策略，皆是構成魔法的重要因素。</p>
-            <p><strong>粉絲專頁：</strong>歐比路藥草魔法實驗室</p>
-        </div>
-
-        <h2>報名方式</h2>
-        <div class="registration-info" style="line-height: 1.8; margin-bottom: 2rem;">
-            <p><strong>方式一：請填寫官方報名表單（直接於下方填寫嵌入表單）</strong></p>
-            <p>填寫完下方 Google 表單並送出後，我們將於三日內回信與您確認。</p>
-            
-            <p style="margin-top: 1.5rem;"><strong>方式二：請來信至信箱報名</strong></p>
-            <p>請來信至 <a href="mailto:{{ site.email | default: 'herbmagic@hotmail.com.tw' }}">{{ site.email | default: 'herbmagic@hotmail.com.tw' }}</a></p>
-            <p>郵件標題請註明：<strong>「報名 {{ page.title | split: ' - ' | first }}」</strong>，並告知您的姓名與聯絡電話即可。</p>
-        </div>
-
-        <div class="registration-form" style="margin-top: 2rem; background: #fff; padding: 10px; border-radius: 8px;">
-            <iframe 
-                src="https://docs.google.com/forms/d/e/1FAIpQLSebe3Zz56_lgc7dhmcwq1i3eIrL7_06rgl5EVcY5QPtrcmD3w/viewform?embedded=true" 
-                width="100%" 
-                height="1250" 
-                frameborder="0" 
-                marginheight="0" 
-                marginwidth="0" 
-                style="display: block; margin: 0 auto; max-width: 640px;">
-                載入中…
-            </iframe>
-        </div>
+  <!-- 為什麼 -->
+  <section class="eg-sec eg-why">
+    <div class="wrap">
+      <p class="eyebrow">課 程 概 述</p>
+      <h2 class="sec">你有想過，大地還給了我們什麼嗎？</h2>
+      <p>大家有想過嗎？除了魔法藥草之外，來自「大地」的恩惠，還有什麼？或許有些人會想到礦石與水晶，但在胡督魔法中，真正承載大地力量的，往往是我們腳下最容易忽略之物——<strong>「塵土與場域」</strong>。</p>
+      <p>有時候，真正的魔法不在遠方，而在你腳下。這也是歐比路老師一直很想開設這門課的原因。</p>
+      <div class="eg-note">有些塵土來自商業繁盛之地；有些來自十字路口；有些則來自人群長期聚集之處。當一個地方長時間累積情感、欲望、交易、死亡、祈禱與記憶後，便可能逐漸形成某種「力量交會場域」，而塵土，則成為這股力量的載體。</div>
     </div>
+  </section>
+
+  <!-- 課程在教什麼 -->
+  <section class="eg-sec eg-what">
+    <div class="wrap">
+      <p class="eyebrow">課 程 詳 情</p>
+      <h2 class="sec">理解土地、場域與靈性力量的實用課程</h2>
+      <p>《大地魔法：來自土地的靈性恩賜》是一門理解「土地、場域與靈性力量」如何運用於魔法工作中的<strong>實用課程</strong>。</p>
+      <p>課程從塵土、場域與靈性力量的關係開始，進一步介紹如何與場域交換、取得允許與建立連結，並解析不同場域的力量特性與實務應用方式。最後，也帶你理解場域與藥草之間，如何形成<strong>魔法策略上的搭配與運用</strong>。</p>
+    </div>
+  </section>
+
+  <!-- 大綱 -->
+  <section class="eg-sec eg-syl" id="syllabus">
+    <div class="wrap">
+      <p class="eyebrow">課 程 大 綱</p>
+      <h2 class="sec">四個單元，從世界觀到實作</h2>
+      <div class="eg-units">
+        <div class="eg-unit"><div class="n">1</div><h3>理論與世界觀</h3><p>祖先、大地母親、場域的整合觀點。</p></div>
+        <div class="eg-unit"><div class="n">2</div><h3>實務運用</h3><p>介紹常見 15 種塵土與場域的魔法運用。</p></div>
+        <div class="eg-unit"><div class="n">3</div><h3>儀式技術</h3><p>進入場域及取得塵土的獻祭儀式。</p></div>
+        <div class="eg-unit"><div class="n">4</div><h3>策略搭接</h3><p>介紹常見 15 種塵土與場域的對應魔法藥草。</p></div>
+      </div>
+      <div class="eg-warn"><strong>備註：</strong>本次課程不包含墳場相關場域介紹。若對此類主題有興趣者，請另洽四月老師。</div>
+    </div>
+  </section>
+
+  <!-- 講師 -->
+  <section class="eg-sec eg-teacher">
+    <div class="wrap">
+      <p class="eyebrow" style="margin-bottom:1.6rem;">講 師 介 紹</p>
+      <div class="eg-teacher-box">
+        <h3>歐比路老師</h3>
+        <p class="role">策略・金錢・防禦・本土藥草</p>
+        <p>研究兒童青少年精神醫學領域時，接觸靈性領域。並在與祖靈相遇的過程中，獲得靈性啟發，開始學習魔法咒術。早上是位熱愛統計學的工程師，晚上則變成鑽研咒術的魔法工作者。喜愛以心理動力觀點詮釋魔法，擅長策略性整合有限資源，獲得最佳化魔法效益。認為現實策略與魔法策略，皆是構成魔法的重要因素。</p>
+        <p><strong>粉絲專頁：</strong>歐比路藥草魔法實驗室</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 費用 -->
+  <section class="eg-sec eg-fee">
+    <div class="wrap">
+      <p class="eyebrow">費 用 與 方 案</p>
+      <h2 class="sec">12/28 前完成報名並繳費，享早鳥價</h2>
+      <div class="eg-plans">
+        <div class="eg-plan hot">
+          <span class="tag">早鳥</span>
+          <div class="amt">NT$ 3,500</div>
+          <p>12/28 前完成報名並繳費</p>
+        </div>
+        <div class="eg-plan">
+          <span class="tag">原價</span>
+          <div class="amt">NT$ 4,500</div>
+          <p>報名截止 2027/01/04（一）</p>
+        </div>
+      </div>
+      <div class="eg-info">
+        <p><strong>⏰ 上課時間：</strong>2027/01/09（六）14:00–16:00</p>
+        <p><strong>🌍 授課方式：</strong>實體面授課程</p>
+        <p><strong>⌛ 報名截止：</strong>2027/01/04（一）</p>
+        <p><strong>👨‍🏫 講師：</strong>歐比路老師</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="eg-sec eg-faq">
+    <div class="wrap">
+      <h2 class="sec">報名前，你可能想知道</h2>
+      <details>
+        <summary>什麼時候上課？是實體還是遠距？</summary>
+        <p>2027/01/09（六）14:00–16:00，是實體面授課程，需要到場上課。</p>
+      </details>
+      <details>
+        <summary>早鳥價要怎麼算？</summary>
+        <p>12/28 前完成報名並繳費，費用是 NT$ 3,500。原價是 NT$ 4,500，報名截止日是 2027/01/04（一）。</p>
+      </details>
+      <details>
+        <summary>報名後怎麼確認？</summary>
+        <p>填寫下方 Google 表單並送出後，會在三日內回信與你確認。</p>
+      </details>
+      <details>
+        <summary>課程有包含墳場相關的場域嗎？</summary>
+        <p>沒有。本次課程不包含墳場相關場域介紹。若對這類主題有興趣，請另洽四月老師。</p>
+      </details>
+      <details>
+        <summary>學了課程，效果一定有保證嗎？</summary>
+        <p>不能這樣說。這門課屬心靈與傳統民俗用途，感受因人而異，不保證特定結果，亦不替代醫療、法律或財務專業建議。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 報名 -->
+  <section class="eg-sec eg-signup" id="signup">
+    <div class="wrap">
+      <h2 class="sec">報名 大地魔法（實體）</h2>
+      <div class="eg-way">
+        <p><b>方式一：填寫官方報名表單</b>（直接在下方填寫）<br>送出後，會在三日內回信與你確認。</p>
+        <p style="margin-top:1rem;"><b>方式二：來信報名</b><br>請來信至 <a href="mailto:{{ site.email | default: 'herbmagic@hotmail.com.tw' }}">{{ site.email | default: 'herbmagic@hotmail.com.tw' }}</a>，郵件標題請註明「報名 大地魔法：來自土地的靈性恩賜」，並告知姓名與聯絡電話即可。</p>
+      </div>
+      <div style="background:#fff;border-radius:10px;padding:.5rem;margin-top:1.4rem;">
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSebe3Zz56_lgc7dhmcwq1i3eIrL7_06rgl5EVcY5QPtrcmD3w/viewform?embedded=true"
+                width="100%" height="1250" frameborder="0" marginheight="0" marginwidth="0"
+                style="display:block;margin:0 auto;max-width:640px;" title="大地魔法（實體）報名表單">載入中…</iframe>
+      </div>
+      <p class="eg-legal">本課程屬心靈與傳統民俗用途，感受因人而異，不保證特定結果，亦不替代醫療、法律或財務專業建議。</p>
+    </div>
+  </section>
 </div>
+
+{% include signup-capture.html accent="#4a5a2f" bg="#f5efe2" %}
