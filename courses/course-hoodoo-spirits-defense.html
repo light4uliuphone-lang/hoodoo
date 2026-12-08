@@ -1,0 +1,263 @@
+---
+layout: default
+title: "胡督魔法神靈系列：適合用於防禦魔法的神靈（實體）｜靈火巫境"
+description: "胡督魔法神靈系列入門課。認識雷格拉聖母、薩米諾男爵、聖亞歷克修斯三位適合防禦魔法的神靈，學習祈禱文，並結合防禦配方做簡易祭壇工作。2027/01/09（六）17:00–18:30。"
+---
+
+<style>
+  /* ===== 胡督魔法神靈：防禦（sp- 前綴）炭灰＋深青＋古金＋米白 ===== */
+  .sp { --sp-ink:#1f2527; --sp-paper:#f3f0e8; --sp-paper2:#e6e2d5; --sp-dark:#14191b; --sp-dark2:#1f2a2c;
+        --sp-teal:#1a5f5f; --sp-gold:#c9973f; --sp-gold-soft:#ead5a6; --sp-red:#8c3b2e;
+        color:var(--sp-ink); line-height:1.9; font-size:1rem; }
+  .sp * { box-sizing:border-box; }
+  .sp .wrap { max-width:860px; margin:0 auto; }
+  .sp-sec { padding:3.2rem 1.25rem; }
+  .sp h2.sec { font-size:1.5rem; margin:0 0 1.2rem; letter-spacing:.06em; color:var(--sp-ink); line-height:1.5; }
+  .sp .eyebrow { display:inline-block; font-size:.85rem; letter-spacing:.4em; color:var(--sp-teal);
+                 border-bottom:1px solid var(--sp-teal); padding-bottom:.3rem; margin-bottom:1rem; }
+  .sp p { margin:0 0 1rem; }
+  .sp-cta { display:inline-block; background:var(--sp-gold); color:#14191b !important; text-decoration:none;
+            padding:.95rem 2.6rem; border-radius:4px; font-weight:700; letter-spacing:.15em;
+            box-shadow:0 4px 14px rgba(201,151,63,.35); transition:transform .15s ease; }
+  .sp-cta.ghost { background:transparent; color:var(--sp-gold-soft) !important; border:1px solid rgba(234,213,166,.6); box-shadow:none; }
+  .sp-cta:hover { transform:translateY(-2px); }
+  @media (prefers-reduced-motion: reduce){ .sp-cta{transition:none} .sp-cta:hover{transform:none} }
+
+  /* Hero */
+  .sp-hero { color:#e9eeee; text-align:center; padding:5rem 1.25rem 4rem;
+             background:radial-gradient(circle at 50% 25%, #1f5a5a, #1f2a2c 55%, #101415 100%); }
+  .sp-hero .back { display:inline-block; color:var(--sp-gold-soft); font-size:.9rem; text-decoration:none; margin-bottom:1.6rem; }
+  .sp-hero .eyebrow { color:var(--sp-gold-soft); border-color:var(--sp-gold-soft); }
+  .sp-hero h1 { font-size:clamp(1.8rem,5.2vw,2.7rem); margin:.8rem 0; color:#fff; letter-spacing:.08em; line-height:1.5; }
+  .sp-hero .sub { max-width:32em; margin:1rem auto; color:var(--sp-gold-soft); font-size:1.08rem; }
+  .sp-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:.6rem 1.2rem; margin:1.4rem 0 1.8rem; }
+  .sp-chips span { border:1px solid rgba(201,151,63,.55); border-radius:999px; padding:.4rem 1.2rem; font-size:.95rem; letter-spacing:.04em; }
+  .sp-hero .btns { display:flex; flex-wrap:wrap; justify-content:center; gap:.8rem; }
+  /* 為什麼 */
+  .sp-why { background:var(--sp-paper); }
+  .sp-note { background:var(--sp-paper2); border-left:4px solid var(--sp-gold); padding:1rem 1.3rem; border-radius:0 6px 6px 0; color:#3a4547; }
+  /* 神靈工作 */
+  .sp-ally { background:var(--sp-dark2); color:#dfe6e6; }
+  .sp-ally h2.sec { color:#fff; }
+  .sp-ally .eyebrow { color:var(--sp-gold-soft); border-color:var(--sp-gold-soft); }
+  .sp-ally strong { color:var(--sp-gold-soft); }
+  /* 三位神靈 */
+  .sp-three { background:var(--sp-paper); }
+  .sp-spirits { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1.4rem; }
+  .sp-spirit { background:#fff; border:1px solid #d6d1c0; border-top:4px solid var(--sp-gold); border-radius:10px; padding:1.5rem 1.3rem; }
+  .sp-spirit .en { font-size:.85rem; color:#6b7477; letter-spacing:.03em; }
+  .sp-spirit h3 { margin:.2rem 0 .6rem; color:var(--sp-teal); font-size:1.2rem; }
+  .sp-spirit p { margin:0; font-size:.95rem; color:#3a4547; }
+  .sp-spirit .role { display:inline-block; margin-bottom:.5rem; font-size:.85rem; font-weight:700; color:#fff; background:var(--sp-teal); border-radius:999px; padding:.1rem .9rem; }
+  /* 課程內容與大綱 */
+  .sp-syl { background:var(--sp-paper2); }
+  .sp-units { margin-top:1.2rem; display:grid; gap:.8rem; }
+  .sp-unit { display:flex; gap:1rem; align-items:flex-start; background:#fff; border:1px solid #d6d1c0; border-radius:10px; padding:1rem 1.3rem; }
+  .sp-unit .n { font-size:1.6rem; font-weight:700; color:var(--sp-teal); line-height:1.3; min-width:1.6rem; }
+  .sp-unit p { margin:0; font-size:.98rem; }
+  .sp-next { margin-top:1.4rem; background:#fff; border-left:4px solid var(--sp-teal); border-radius:0 6px 6px 0; padding:.9rem 1.2rem; font-size:.95rem; color:#3a4547; }
+  /* 講師 */
+  .sp-teacher { background:var(--sp-paper); }
+  .sp-teacher-box { max-width:720px; margin:0 auto; }
+  .sp-teacher h3 { margin:0 0 .3rem; font-size:1.4rem; color:var(--sp-teal); }
+  .sp-teacher .role { color:var(--sp-teal); font-size:.92rem; margin:0 0 1rem; }
+  /* 費用 */
+  .sp-fee { background:var(--sp-paper2); }
+  .sp-plans { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1.4rem; }
+  .sp-plan { background:#fff; border:1px solid #d6d1c0; border-radius:12px; padding:1.5rem 1.1rem; text-align:center; }
+  .sp-plan.hot { border:2px solid var(--sp-gold); }
+  .sp-plan .tag { display:inline-block; font-size:.82rem; letter-spacing:.15em; color:#fff; background:var(--sp-teal); border-radius:999px; padding:.15rem .9rem; }
+  .sp-plan.hot .tag { background:var(--sp-red); }
+  .sp-plan .amt { font-size:1.9rem; font-weight:700; margin:.5rem 0 .2rem; line-height:1.3; }
+  .sp-plan p { margin:0; font-size:.9rem; color:#4d595b; }
+  .sp-info { margin-top:1.4rem; background:#fff; border:1px solid #d6d1c0; border-radius:10px; padding:1.2rem 1.5rem; }
+  .sp-info p { margin:.3rem 0; font-size:.97rem; }
+  /* FAQ */
+  .sp-faq { background:var(--sp-paper); }
+  .sp-faq details { background:#fff; border:1px solid #d6d1c0; border-radius:8px; margin-bottom:.8rem; padding:.2rem 1.2rem; }
+  .sp-faq summary { cursor:pointer; padding:.9rem 0; font-weight:700; }
+  .sp-faq details p { margin:0 0 1rem; font-size:.96rem; color:#2f3a3c; }
+  /* 報名 */
+  .sp-signup { background:var(--sp-dark); color:#dfe6e6; text-align:center; }
+  .sp-signup h2.sec { color:#fff; }
+  .sp .sp-legal { font-size:.85rem; color:#a5b0b1; max-width:40em; margin:1.6rem auto 0; }
+  @media (max-width:720px){
+    .sp-spirits, .sp-plans { grid-template-columns:1fr; }
+  }
+</style>
+
+<div class="sp">
+  <!-- Hero -->
+  <header class="sp-hero">
+    <a href="/course/" class="back">← 返回課程中心</a>
+    <div class="wrap">
+      <span class="eyebrow">胡 督 魔 法 神 靈 系 列</span>
+      <h1>適合用於防禦魔法的神靈</h1>
+      <p class="sub">守住好不容易得來的成果。<br>為你的防禦魔法，邀請神靈一同合作。</p>
+      <div class="sp-chips">
+        <span>🌍 實體面授</span>
+        <span>📅 2027/01/09（六）17:00–18:30</span>
+        <span>💰 首開價 NT$ 2,800</span>
+        <span>⏰ 報名截止 2027/01/04</span>
+      </div>
+      <div class="btns">
+        <a href="#syllabus" class="sp-cta ghost">看課程大綱</a>
+        <a href="#signup" class="sp-cta">我要報名 →</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 為什麼 -->
+  <section class="sp-sec sp-why">
+    <div class="wrap">
+      <p class="eyebrow">為 什 麼 要 學 防 禦</p>
+      <h2 class="sec">得到之後，還要守得住</h2>
+      <p>我們在學習魔法的過程中，往往會著重於如何增加金錢收入、提升個人魅力，以及為自己創造更多的好運與機會，卻鮮少思考該如何守住這些好不容易獲得的事物。畢竟，隨著我們所擁有的資源增加、人際關係拓展，乃至於在職場上逐漸受到重視，我們所需要面對的競爭與紛擾也可能隨之增加。</p>
+      <div class="sp-note">學習防禦魔法並不單只是為了抵禦魔法攻擊，而是希望藉由防禦魔法的建立與維護，減少外在的人、事、物對於自身生活所造成的干擾，讓我們原有的好運、生活品質及努力得來的成果得以穩固。</div>
+    </div>
+  </section>
+
+  <!-- 神靈工作 -->
+  <section class="sp-sec sp-ally">
+    <div class="wrap">
+      <p class="eyebrow">邀 請 神 靈 的 同 盟 合 作</p>
+      <h2 class="sec">除了藥草，還可以邀請神靈同行</h2>
+      <p>除了借助藥草的魔法特性外，我們也可以藉由<strong>「邀請神靈的同盟合作」</strong>，為自身的防禦魔法加入不同面向的品質。</p>
+      <p>回顧胡督魔法的發展及與其有所交會的信仰傳統，不論是非洲祖靈信仰於美洲大陸落地生根後所發展出的海地巫毒、受到天主教信仰影響的聖徒魔法，乃至於路易斯安那巫毒、中南美洲的薩太里阿、巴西的非裔宗教傳統等，我們始終能看見「邀請神靈的同盟合作」佔有一席之地。</p>
+      <p>在胡督魔法當中，我們之所以會這麼做，是希望在借助藥草的魔法特性建構出魔法後，藉由神靈的賜福，借助神靈特有的品質與職權，為原有的魔法品質帶來不同面向的增益與催化，進一步協助我們推動願望的運行。</p>
+      <p>只是，我們時常提到<strong>神靈工作有其風險存在</strong>。在這個看似神神祕祕的面紗背後，有哪些事情是需要留意的？為什麼我們總是將「風險」這兩個字掛在嘴邊？為此，胡督魔法神靈系列將以入門的角度，帶領大家初步認識神靈工作。</p>
+    </div>
+  </section>
+
+  <!-- 三位神靈 -->
+  <section class="sp-sec sp-three">
+    <div class="wrap">
+      <p class="eyebrow">本 次 介 紹 的 三 位 神 靈</p>
+      <h2 class="sec">三位適合用於防禦魔法的神靈</h2>
+      <div class="sp-spirits">
+        <div class="sp-spirit">
+          <span class="role">看顧・守護・穩定</span>
+          <h3>雷格拉聖母</h3>
+          <div class="en">Our Lady of Regla</div>
+          <p>看顧、守護與穩定。</p>
+        </div>
+        <div class="sp-spirit">
+          <span class="role">靈性防禦・生命守護</span>
+          <h3>薩米諾男爵</h3>
+          <div class="en">Baron Samedi</div>
+          <p>靈性防禦、抵禦詛咒與生命守護。</p>
+        </div>
+        <div class="sp-spirit">
+          <span class="role">驅離・隔離・遠離紛擾</span>
+          <h3>聖亞歷克修斯</h3>
+          <div class="en">San Alejo</div>
+          <p>驅離、隔離與遠離紛擾。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;">課程會介紹這三位神靈的背景、品質與職權、相對應的祈禱文，以及如何簡易地結合胡督防禦魔法配方，邀請神靈一同進行防禦魔法。</p>
+    </div>
+  </section>
+
+  <!-- 大綱 -->
+  <section class="sp-sec sp-syl" id="syllabus">
+    <div class="wrap">
+      <p class="eyebrow">課 程 大 綱</p>
+      <h2 class="sec">五個單元，建立神靈工作的基本框架</h2>
+      <div class="sp-units">
+        <div class="sp-unit"><span class="n">1</span><p>神靈工作的基本入門認知</p></div>
+        <div class="sp-unit"><span class="n">2</span><p>認識 Our Lady of Regla 與祈禱文</p></div>
+        <div class="sp-unit"><span class="n">3</span><p>認識 Baron Samedi 與祈禱文</p></div>
+        <div class="sp-unit"><span class="n">4</span><p>認識 San Alejo 與祈禱文</p></div>
+        <div class="sp-unit"><span class="n">5</span><p>簡易防禦祭壇魔法工作</p></div>
+      </div>
+      <p style="margin-top:1.2rem;">希望大家能藉由這門課建立起神靈工作的基本框架，理解為何神靈工作會有風險存在，同時也為自己的防禦魔法加入不同面向的元素。</p>
+      <div class="sp-next">若修完這門課之後想更進一步認識胡督魔法，歡迎修習四月老師的<strong>藥草魔法初階課程</strong>與<strong>胡督魔法單元系列課程</strong>。</div>
+    </div>
+  </section>
+
+  <!-- 講師 -->
+  <section class="sp-sec sp-teacher">
+    <div class="wrap">
+      <p class="eyebrow" style="margin-bottom:1.6rem;">講 師 介 紹</p>
+      <div class="sp-teacher-box">
+        <h3>歐比路老師</h3>
+        <p class="role">策略・金錢・防禦・本土藥草</p>
+        <p>研究兒童青少年精神醫學領域時，接觸靈性領域。並在與祖靈相遇的過程中，獲得靈性啟發，開始學習魔法咒術。早上是位熱愛統計學的工程師，晚上則變成鑽研咒術的魔法工作者。喜愛以心理動力觀點詮釋魔法，擅長策略性整合有限資源，獲得最佳化魔法效益。認為現實策略與魔法策略，皆是構成魔法的重要因素。</p>
+        <p><strong>粉絲專頁：</strong>歐比路藥草魔法實驗室</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 費用 -->
+  <section class="sp-sec sp-fee">
+    <div class="wrap">
+      <p class="eyebrow">費 用 與 方 案</p>
+      <h2 class="sec">首開價 NT$ 2,800，之後調整為早鳥價</h2>
+      <div class="sp-plans">
+        <div class="sp-plan hot">
+          <span class="tag">首開價</span>
+          <div class="amt">NT$ 2,800</div>
+          <p>首次開課優惠</p>
+        </div>
+        <div class="sp-plan">
+          <span class="tag">早鳥價</span>
+          <div class="amt">NT$ 3,500</div>
+          <p>首開價結束後</p>
+        </div>
+        <div class="sp-plan">
+          <span class="tag">原價</span>
+          <div class="amt">NT$ 4,500</div>
+          <p>報名截止 2027/01/04（一）</p>
+        </div>
+      </div>
+      <div class="sp-info">
+        <p><strong>⏰ 上課時間：</strong>2027/01/09（六）17:00–18:30</p>
+        <p><strong>🌍 授課方式：</strong>實體面授課程</p>
+        <p><strong>⌛ 報名截止：</strong>2027/01/04（一）</p>
+        <p><strong>👨‍🏫 講師：</strong>歐比路老師</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sp-sec sp-faq">
+    <div class="wrap">
+      <h2 class="sec">報名前，你可能想知道</h2>
+      <details>
+        <summary>什麼時候上課？是實體還是遠距？</summary>
+        <p>2027/01/09（六）17:00–18:30，是實體面授課程，需要到場上課。</p>
+      </details>
+      <details>
+        <summary>這門課適合什麼程度的人？</summary>
+        <p>胡督魔法神靈系列以入門的角度，帶領大家初步認識神靈工作。課程會先講基本認知，再逐一介紹三位神靈。</p>
+      </details>
+      <details>
+        <summary>費用怎麼算？</summary>
+        <p>原價 NT$ 4,500。首開價 NT$ 2,800，首開價結束後調整為早鳥價 NT$ 3,500。報名截止日是 2027/01/04（一）。</p>
+      </details>
+      <details>
+        <summary>為什麼一直提到神靈工作有「風險」？</summary>
+        <p>這正是課程第一個單元要談的。我們會從基本認知開始，說明神靈工作有哪些需要留意的地方，再進入三位神靈的介紹與簡易祭壇工作。</p>
+      </details>
+      <details>
+        <summary>學了課程，效果一定有保證嗎？</summary>
+        <p>不能這樣說。這門課屬心靈與傳統民俗用途，感受因人而異，不保證特定結果，亦不替代醫療、法律或財務專業建議。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 報名 -->
+  <section class="sp-sec sp-signup" id="signup">
+    <div class="wrap">
+      <h2 class="sec">報名 胡督魔法神靈：適合用於防禦魔法的神靈</h2>
+      <div style="background:#fff;border-radius:10px;padding:.5rem;margin-top:1.4rem;">
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd7ClI_aW0FE2FsCw6Lm1wvKOi4E4ASvtHd-ZyLtaKx4bJoqg/viewform?embedded=true"
+                width="100%" height="1250" frameborder="0" marginheight="0" marginwidth="0"
+                style="display:block;margin:0 auto;max-width:640px;" title="胡督魔法神靈：適合用於防禦魔法的神靈（實體）報名表單">載入中…</iframe>
+      </div>
+      <p class="sp-legal">本課程屬心靈與傳統民俗用途，感受因人而異，不保證特定結果，亦不替代醫療、法律或財務專業建議。</p>
+    </div>
+  </section>
+</div>
+
+{% include signup-capture.html accent="#1a5f5f" bg="#f3f0e8" %}
