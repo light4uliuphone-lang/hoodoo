@@ -1,85 +1,244 @@
 ---
 layout: default
-title: "現代魔法－保護符印實作 (實體) - 歐比路老師"
-description: "探索歐比路老師的現代保護符印實體課程。混沌魔法實踐系統，提供四張專屬設計的保護符印，解說符印脈絡、啟動與日常實踐技術，協助您穩定自身能量並建立專屬的保護界線。"
+title: "現代魔法－保護符印實作（實體）｜靈火巫境"
+description: "歐比路老師的現代保護符印實體課程。混沌魔法實踐系統，提供四張專屬設計的保護符印，解說符印脈絡、啟動與日常維護，建立穩定自身的保護界線。2027/01/10（日）14:00–15:30。"
 permalink: /courses/course-modern-07/
 ---
 
-<div class="container" style="padding: 3rem 0;">
-    <a href="/course/" class="back-link">← 返回課程中心</a>
+<style>
+  /* ===== 現代魔法－保護符印實作 course-modern-07（sg- 前綴）深黑紫＋電光紫＋古金 ===== */
+  .sg { --sg-ink:#221a2e; --sg-paper:#f4f0fa; --sg-paper2:#e9e2f4; --sg-dark:#150f22; --sg-dark2:#241636;
+        --sg-violet:#6d4dc7; --sg-electric:#8f5cff; --sg-gold:#c9973f; --sg-gold-soft:#ead5a6; --sg-red:#8c3b2e;
+        color:var(--sg-ink); line-height:1.9; font-size:1rem; }
+  .sg * { box-sizing:border-box; }
+  .sg .wrap { max-width:860px; margin:0 auto; }
+  .sg-sec { padding:3.2rem 1.25rem; }
+  .sg h2.sec { font-size:1.5rem; margin:0 0 1.2rem; letter-spacing:.06em; color:var(--sg-ink); line-height:1.5; }
+  .sg .eyebrow { display:inline-block; font-size:.85rem; letter-spacing:.4em; color:var(--sg-violet);
+                 border-bottom:1px solid var(--sg-violet); padding-bottom:.3rem; margin-bottom:1rem; }
+  .sg p { margin:0 0 1rem; }
+  .sg-cta { display:inline-block; background:var(--sg-gold); color:#150f22 !important; text-decoration:none;
+            padding:.95rem 2.6rem; border-radius:4px; font-weight:700; letter-spacing:.15em;
+            box-shadow:0 4px 14px rgba(201,151,63,.35); transition:transform .15s ease; }
+  .sg-cta.ghost { background:transparent; color:var(--sg-gold-soft) !important; border:1px solid rgba(234,213,166,.6); box-shadow:none; }
+  .sg-cta:hover { transform:translateY(-2px); }
+  @media (prefers-reduced-motion: reduce){ .sg-cta{transition:none} .sg-cta:hover{transform:none} }
 
-    <div class="course-detail-header">
-        <h1>{{ page.title | split: " - " | first }}</h1>
-        <div class="meta">
-            <span>✨ 現代與符印</span>
-            <span>🛡️ 防禦與保護</span>
-            <span>🆕 首開特惠</span>
-            <span>👨‍🏫 歐比路老師</span>
-        </div>
+  /* Hero */
+  .sg-hero { color:#ece6f6; text-align:center; padding:5rem 1.25rem 4rem;
+             background:radial-gradient(circle at 50% 25%, #4a2f8f, #241636 55%, #0f0a18 100%); }
+  .sg-hero .back { display:inline-block; color:var(--sg-gold-soft); font-size:.9rem; text-decoration:none; margin-bottom:1.6rem; }
+  .sg-hero .eyebrow { color:var(--sg-gold-soft); border-color:var(--sg-gold-soft); }
+  .sg-hero h1 { font-size:clamp(1.9rem,5.4vw,2.8rem); margin:.8rem 0; color:#fff; letter-spacing:.1em; line-height:1.5; }
+  .sg-hero .sub { max-width:32em; margin:1rem auto; color:var(--sg-gold-soft); font-size:1.08rem; }
+  .sg-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:.6rem 1.2rem; margin:1.4rem 0 1.8rem; }
+  .sg-chips span { border:1px solid rgba(201,151,63,.55); border-radius:999px; padding:.4rem 1.2rem; font-size:.95rem; letter-spacing:.04em; }
+  .sg-hero .btns { display:flex; flex-wrap:wrap; justify-content:center; gap:.8rem; }
+  /* 概述 */
+  .sg-why { background:var(--sg-paper); }
+  .sg-note { background:var(--sg-paper2); border-left:4px solid var(--sg-gold); padding:1rem 1.3rem; border-radius:0 6px 6px 0; color:#3e3350; }
+  /* 重點 */
+  .sg-core { background:var(--sg-dark2); color:#e4dcf0; }
+  .sg-core h2.sec { color:#fff; }
+  .sg-core .eyebrow { color:var(--sg-gold-soft); border-color:var(--sg-gold-soft); }
+  .sg-core strong { color:var(--sg-gold-soft); }
+  /* 四張符印 */
+  .sg-four { background:var(--sg-paper); }
+  .sg-sigils { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin-top:1.4rem; }
+  .sg-sigil { background:#fff; border:1px solid #d9cfe8; border-top:4px solid var(--sg-electric); border-radius:10px; padding:1.4rem 1.4rem; }
+  .sg-sigil .n { font-size:.85rem; letter-spacing:.2em; color:var(--sg-violet); font-weight:700; }
+  .sg-sigil h3 { margin:.3rem 0 .4rem; color:var(--sg-ink); font-size:1.15rem; }
+  .sg-sigil p { margin:0; font-size:.95rem; color:#3e3350; }
+  /* 大綱 */
+  .sg-syl { background:var(--sg-paper2); }
+  .sg-units { margin-top:1.2rem; display:grid; gap:.8rem; }
+  .sg-unit { display:flex; gap:1rem; align-items:flex-start; background:#fff; border:1px solid #d9cfe8; border-radius:10px; padding:1rem 1.3rem; }
+  .sg-unit .n { font-size:1.6rem; font-weight:700; color:var(--sg-violet); line-height:1.3; min-width:1.6rem; }
+  .sg-unit p { margin:0; font-size:.98rem; }
+  /* 講師 */
+  .sg-teacher { background:var(--sg-paper); }
+  .sg-teacher-box { max-width:720px; margin:0 auto; }
+  .sg-teacher h3 { margin:0 0 .3rem; font-size:1.4rem; color:var(--sg-violet); }
+  .sg-teacher .role { color:#1a5f5f; font-size:.92rem; margin:0 0 1rem; }
+  /* 費用 */
+  .sg-fee { background:var(--sg-paper2); }
+  .sg-plans { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin-top:1.4rem; }
+  .sg-plan { background:#fff; border:1px solid #d9cfe8; border-radius:12px; padding:1.6rem 1.4rem; text-align:center; }
+  .sg-plan.hot { border:2px solid var(--sg-gold); }
+  .sg-plan .tag { display:inline-block; font-size:.82rem; letter-spacing:.15em; color:#fff; background:var(--sg-violet); border-radius:999px; padding:.15rem .9rem; }
+  .sg-plan.hot .tag { background:var(--sg-red); }
+  .sg-plan .amt { font-size:2rem; font-weight:700; margin:.5rem 0 .2rem; line-height:1.3; }
+  .sg-plan p { margin:0; font-size:.93rem; color:#52476a; }
+  .sg-info { margin-top:1.4rem; background:#fff; border:1px solid #d9cfe8; border-radius:10px; padding:1.2rem 1.5rem; }
+  .sg-info p { margin:.3rem 0; font-size:.97rem; }
+  /* FAQ */
+  .sg-faq { background:var(--sg-paper); }
+  .sg-faq details { background:#fff; border:1px solid #d9cfe8; border-radius:8px; margin-bottom:.8rem; padding:.2rem 1.2rem; }
+  .sg-faq summary { cursor:pointer; padding:.9rem 0; font-weight:700; }
+  .sg-faq details p { margin:0 0 1rem; font-size:.96rem; color:#32283f; }
+  /* 報名 */
+  .sg-signup { background:var(--sg-dark); color:#e4dcf0; text-align:center; }
+  .sg-signup h2.sec { color:#fff; }
+  .sg-signup a { color:var(--sg-gold-soft); }
+  .sg-way { max-width:620px; margin:0 auto 1.4rem; text-align:left; background:rgba(255,255,255,.05); border:1px solid rgba(201,151,63,.35); border-radius:10px; padding:1.2rem 1.5rem; }
+  .sg-way p { margin:.3rem 0; font-size:.96rem; }
+  .sg-way b { color:var(--sg-gold-soft); }
+  .sg .sg-legal { font-size:.85rem; color:#b3a8c6; max-width:40em; margin:1.6rem auto 0; }
+  @media (max-width:720px){
+    .sg-sigils, .sg-plans { grid-template-columns:1fr; }
+  }
+</style>
+
+<div class="sg">
+  <!-- Hero -->
+  <header class="sg-hero">
+    <a href="/course/" class="back">← 返回課程中心</a>
+    <div class="wrap">
+      <span class="eyebrow">混 沌 魔 法 ・ 符 印 實 作</span>
+      <h1>現代魔法－保護符印實作</h1>
+      <p class="sub">不是建立恐懼，而是建立「穩定自身」的能力。<br>四張專屬保護符印，從日常開始實踐。</p>
+      <div class="sg-chips">
+        <span>🌍 實體面授</span>
+        <span>📅 2027/01/10（日）14:00–15:30</span>
+        <span>💰 早鳥 NT$ 3,500</span>
+        <span>⏰ 報名截止 2027/01/04</span>
+      </div>
+      <div class="btns">
+        <a href="#syllabus" class="sg-cta ghost">看課程大綱</a>
+        <a href="#signup" class="sg-cta">我要報名 →</a>
+      </div>
     </div>
+  </header>
 
-    <div class="course-detail-content">
-        <h2>課程概述</h2>
-        <p>在魔法的發展歷史當中有許多不同的魔法系統，好比說：有歷史淵源的胡督魔法。事實上在近代中也有幾支新生代的魔法系統，其中一個便是較為人所知的渾沌魔法系統。在混沌魔法系統中<strong>「符印（Sigil）」</strong>是時常使用的魔法形式，而符印是種將我們的願望轉化成符號的一種符咒形式。</p>
-        <p>其實，魔法符印與東方符咒的概念非常相似。只是相較於大家印象中的「驅邪」與「避煞」，我認為真正有效的保護魔法，並不只是單純地阻擋外來影響，而是讓自身的生活、情緒、人際與能量運作，能維持在較為穩定的狀態。</p>
-
-        <h2>課程詳情</h2>
-        <p>很多時候，問題並不是來自於「被攻擊」，而是長期消耗、情緒干擾、人際壓力、自我懷疑、環境混亂，逐漸讓一個人的狀態失去平衡。當自身的狀態開始不穩定時，外界的影響便更容易滲透進來。</p>
-        <p>因此，這門課的重點，並不是建立恐懼，而是建立<strong>「穩定自身」</strong>的能力。在《現代魔法－保護魔法符印實作》中，將會提供四張已設計好的魔法符印，藉由課程中講解符印的脈絡與使用方式，讓大家可以從日常生活中實踐魔法，建立屬於自己的保護界線與能量秩序。</p>
-
-        <h2>課程大綱</h2>
-        <div class="syllabus-grid">
-            <ol>
-                <li><strong>混沌魔法與符印核心：</strong>符印魔法原理簡介與運作邏輯</li>
-                <li><strong>實務操作技術：</strong>符印的啟動與日常維護使用方式</li>
-                <li><strong>四張專屬保護符印剖析：</strong>
-                    <ul>
-                        <li><strong>魔法符印 I：</strong>穩定自身能量的符印</li>
-                        <li><strong>魔法符印 II：</strong>減少外界干擾的符印</li>
-                        <li><strong>魔法符印 III：</strong>清除負面累積的符印</li>
-                        <li><strong>魔法符印 IV：</strong>建立保護界線的符印</li>
-                    </ul>
-                </li>
-            </ol>
-        </div>
-
-        <h2>課程資訊</h2>
-        <div class="course-info-box">
-            <p><strong>⏰ 上課時間：</strong>7/11 (六) 17:00-18:30</p>
-            <p><strong>🌐 授課方式：</strong>實體面授課程</p>
-            <p><strong>💰 課程價格：</strong>首開特惠價 <strong>2,800元</strong>（原價：4,500元）</p>
-            <p><strong>⌛ 報名截止：</strong>7/06 截止報名</p>
-            <p><strong>👨‍🏫 講師：</strong>歐比路老師</p>
-        </div>
-
-        <h2>講師介紹</h2>
-        <div class="teacher-info">
-            <h3>歐比路老師</h3>
-            <p>研究兒童青少年精神醫學領域時，接觸靈性領域。並在與祖靈相遇的過程中，獲得靈性啟發，開始學習魔法咒術。早上是位熱愛統計學的工程師，晚上則變成鑽研咒術的魔法工作者。喜愛以心理動力觀點詮釋魔法，擅長策略性整合有限資源，獲得最佳化魔法效益。認為現實策略與魔法策略，皆是構成魔法的重要因素。</p>
-            <p><strong>粉絲專頁：</strong>歐比路藥草魔法實驗室</p>
-        </div>
-
-        <h2>報名方式</h2>
-        <div class="registration-info" style="line-height: 1.8; margin-bottom: 2rem;">
-            <p><strong>方式一：請填寫官方報名表單（直接於下方填寫嵌入表單）</strong></p>
-            <p>填寫完下方 Google 表單並送出後，我們將於三日內回信與您確認。</p>
-            
-            <p style="margin-top: 1.5rem;"><strong>方式二：請來信至信箱報名</strong></p>
-            <p>請來信至 <a href="mailto:{{ site.email | default: 'herbmagic@hotmail.com.tw' }}">{{ site.email | default: 'herbmagic@hotmail.com.tw' }}</a></p>
-            <p>郵件標題請註明：<strong>「報名 {{ page.title | split: ' - ' | first }}」</strong>，並告知您的姓名與聯絡電話即可。</p>
-        </div>
-
-        <div class="registration-form" style="margin-top: 2rem; background: #fff; padding: 10px; border-radius: 8px;">
-            <iframe 
-                src="https://docs.google.com/forms/d/e/1FAIpQLSdi-tjKiUQdjsVYMCHbTKdsN3jI4osdRCzR5A38wfvFq_Hprw/viewform?embedded=true" 
-                width="100%" 
-                height="1250" 
-                frameborder="0" 
-                marginheight="0" 
-                marginwidth="0" 
-                style="display: block; margin: 0 auto; max-width: 640px;">
-                載入中…
-            </iframe>
-        </div>
+  <!-- 概述 -->
+  <section class="sg-sec sg-why">
+    <div class="wrap">
+      <p class="eyebrow">課 程 概 述</p>
+      <h2 class="sec">什麼是符印？</h2>
+      <p>在魔法的發展歷史當中有許多不同的魔法系統，好比說：有歷史淵源的胡督魔法。事實上在近代也有幾支新生代的魔法系統，其中一個便是較為人所知的混沌魔法系統。在混沌魔法系統中，<strong>「符印（Sigil）」</strong>是時常使用的魔法形式，而符印是將我們的願望轉化成符號的一種符咒形式。</p>
+      <div class="sg-note">魔法符印與東方符咒的概念非常相似。只是相較於大家印象中的「驅邪」與「避煞」，歐比路老師認為真正有效的保護魔法，並不只是單純地阻擋外來影響，而是讓自身的生活、情緒、人際與能量運作，能維持在較為穩定的狀態。</div>
     </div>
+  </section>
+
+  <!-- 重點 -->
+  <section class="sg-sec sg-core">
+    <div class="wrap">
+      <p class="eyebrow">課 程 詳 情</p>
+      <h2 class="sec">問題常常不是「被攻擊」，而是狀態失去平衡</h2>
+      <p>很多時候，問題並不是來自於「被攻擊」，而是長期消耗、情緒干擾、人際壓力、自我懷疑、環境混亂，逐漸讓一個人的狀態失去平衡。當自身的狀態開始不穩定時，外界的影響便更容易滲透進來。</p>
+      <p>因此，這門課的重點，並不是建立恐懼，而是建立<strong>「穩定自身」</strong>的能力。課程會提供<strong>四張已設計好的魔法符印</strong>，藉由講解符印的脈絡與使用方式，讓大家可以從日常生活中實踐魔法，建立屬於自己的保護界線與能量秩序。</p>
+    </div>
+  </section>
+
+  <!-- 四張符印 -->
+  <section class="sg-sec sg-four">
+    <div class="wrap">
+      <p class="eyebrow">四 張 專 屬 保 護 符 印</p>
+      <h2 class="sec">課程會剖析的四張符印</h2>
+      <div class="sg-sigils">
+        <div class="sg-sigil"><div class="n">符印 I</div><h3>穩定自身能量</h3><p>讓自己的狀態先穩下來。</p></div>
+        <div class="sg-sigil"><div class="n">符印 II</div><h3>減少外界干擾</h3><p>降低外在人事物帶來的打擾。</p></div>
+        <div class="sg-sigil"><div class="n">符印 III</div><h3>清除負面累積</h3><p>處理長期累積下來的消耗。</p></div>
+        <div class="sg-sigil"><div class="n">符印 IV</div><h3>建立保護界線</h3><p>為自己劃出清楚的界線。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 大綱 -->
+  <section class="sg-sec sg-syl" id="syllabus">
+    <div class="wrap">
+      <p class="eyebrow">課 程 大 綱</p>
+      <h2 class="sec">三個單元，從原理到日常使用</h2>
+      <div class="sg-units">
+        <div class="sg-unit"><span class="n">1</span><p><strong>混沌魔法與符印核心：</strong>符印魔法原理簡介與運作邏輯。</p></div>
+        <div class="sg-unit"><span class="n">2</span><p><strong>實務操作技術：</strong>符印的啟動與日常維護使用方式。</p></div>
+        <div class="sg-unit"><span class="n">3</span><p><strong>四張專屬保護符印剖析：</strong>魔法符印 I 穩定自身能量、II 減少外界干擾、III 清除負面累積、IV 建立保護界線。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 講師 -->
+  <section class="sg-sec sg-teacher">
+    <div class="wrap">
+      <p class="eyebrow" style="margin-bottom:1.6rem;">講 師 介 紹</p>
+      <div class="sg-teacher-box">
+        <h3>歐比路老師</h3>
+        <p class="role">策略・金錢・防禦・本土藥草</p>
+        <p>研究兒童青少年精神醫學領域時，接觸靈性領域。並在與祖靈相遇的過程中，獲得靈性啟發，開始學習魔法咒術。早上是位熱愛統計學的工程師，晚上則變成鑽研咒術的魔法工作者。喜愛以心理動力觀點詮釋魔法，擅長策略性整合有限資源，獲得最佳化魔法效益。認為現實策略與魔法策略，皆是構成魔法的重要因素。</p>
+        <p><strong>粉絲專頁：</strong>歐比路藥草魔法實驗室</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 費用 -->
+  <section class="sg-sec sg-fee">
+    <div class="wrap">
+      <p class="eyebrow">費 用 與 方 案</p>
+      <h2 class="sec">12/28 前完成報名並繳費，享早鳥價</h2>
+      <div class="sg-plans">
+        <div class="sg-plan hot">
+          <span class="tag">早鳥</span>
+          <div class="amt">NT$ 3,500</div>
+          <p>12/28 前完成報名並繳費</p>
+        </div>
+        <div class="sg-plan">
+          <span class="tag">原價</span>
+          <div class="amt">NT$ 4,500</div>
+          <p>報名截止 2027/01/04（一）</p>
+        </div>
+      </div>
+      <div class="sg-info">
+        <p><strong>⏰ 上課時間：</strong>2027/01/10（日）14:00–15:30</p>
+        <p><strong>🌍 授課方式：</strong>實體面授課程</p>
+        <p><strong>⌛ 報名截止：</strong>2027/01/04（一）</p>
+        <p><strong>👨‍🏫 講師：</strong>歐比路老師</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sg-sec sg-faq">
+    <div class="wrap">
+      <h2 class="sec">報名前，你可能想知道</h2>
+      <details>
+        <summary>什麼時候上課？是實體還是遠距？</summary>
+        <p>2027/01/10（日）14:00–15:30，是實體面授課程，需要到場上課。</p>
+      </details>
+      <details>
+        <summary>課程會拿到符印嗎？</summary>
+        <p>課程會提供四張已設計好的魔法符印，並講解每張符印的脈絡、啟動方式與日常維護。</p>
+      </details>
+      <details>
+        <summary>早鳥價要怎麼算？</summary>
+        <p>12/28 前完成報名並繳費，費用是 NT$ 3,500。原價是 NT$ 4,500，報名截止日是 2027/01/04（一）。</p>
+      </details>
+      <details>
+        <summary>報名後怎麼確認？</summary>
+        <p>填寫下方 Google 表單並送出後，會在三日內回信與你確認。</p>
+      </details>
+      <details>
+        <summary>學了課程，效果一定有保證嗎？</summary>
+        <p>不能這樣說。這門課屬心靈與傳統民俗用途，感受因人而異，不保證特定結果，亦不替代醫療、法律或財務專業建議。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 報名 -->
+  <section class="sg-sec sg-signup" id="signup">
+    <div class="wrap">
+      <h2 class="sec">報名 現代魔法－保護符印實作（實體）</h2>
+      <div class="sg-way">
+        <p><b>方式一：填寫官方報名表單</b>（直接在下方填寫）<br>送出後，會在三日內回信與你確認。</p>
+        <p style="margin-top:1rem;"><b>方式二：來信報名</b><br>請來信至 <a href="mailto:{{ site.email | default: 'herbmagic@hotmail.com.tw' }}">{{ site.email | default: 'herbmagic@hotmail.com.tw' }}</a>，郵件標題請註明「報名 現代魔法－保護符印實作」，並告知姓名與聯絡電話即可。</p>
+      </div>
+      <div style="background:#fff;border-radius:10px;padding:.5rem;margin-top:1.4rem;">
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdi-tjKiUQdjsVYMCHbTKdsN3jI4osdRCzR5A38wfvFq_Hprw/viewform?embedded=true"
+                width="100%" height="1250" frameborder="0" marginheight="0" marginwidth="0"
+                style="display:block;margin:0 auto;max-width:640px;" title="現代魔法－保護符印實作（實體）報名表單">載入中…</iframe>
+      </div>
+      <p class="sg-legal">本課程屬心靈與傳統民俗用途，感受因人而異，不保證特定結果，亦不替代醫療、法律或財務專業建議。</p>
+    </div>
+  </section>
 </div>
+
+{% include signup-capture.html accent="#6d4dc7" bg="#f4f0fa" %}
