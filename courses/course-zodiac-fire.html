@@ -85,6 +85,10 @@ description: "時間之流：循著黃道運行的魔法。歐比路老師與占
   /* 報名 */
   .zd-signup { background:var(--zd-dark); color:#eadfd2; text-align:center; }
   .zd-signup h2.sec { color:#fff; }
+  .zd-signup a { color:var(--zd-gold-soft); }
+  .zd-way { max-width:620px; margin:0 auto 1.4rem; text-align:left; background:rgba(255,255,255,.05); border:1px solid rgba(201,151,63,.35); border-radius:10px; padding:1.2rem 1.5rem; }
+  .zd-way p { margin:.3rem 0; font-size:.96rem; }
+  .zd-way b { color:var(--zd-gold-soft); }
   .zd .zd-legal { font-size:.85rem; color:#b9aaa3; max-width:40em; margin:1.6rem auto 0; }
   @media (max-width:720px){
     .zd-grid, .zd-plans, .zd-tgrid { grid-template-columns:1fr; }
@@ -273,6 +277,10 @@ description: "時間之流：循著黃道運行的魔法。歐比路老師與占
   <section class="zd-sec zd-signup" id="signup">
     <div class="wrap">
       <h2 class="sec">報名 十二星座與魔法儀式：火象星座</h2>
+      <div class="zd-way">
+        <p><b>方式一：填寫官方報名表單</b>（直接在下方填寫）<br>送出後，會在三日內回信與你確認。</p>
+        <p style="margin-top:1rem;"><b>方式二：來信報名</b><br>如果無法使用表單，請來信至 <a href="mailto:{{ site.email | default: 'herbmagic@hotmail.com.tw' }}">{{ site.email | default: 'herbmagic@hotmail.com.tw' }}</a>，郵件標題請註明「報名 十二星座與魔法儀式：火象星座」，並告知姓名與聯絡電話即可。</p>
+      </div>
       <div style="background:#fff;border-radius:10px;padding:.5rem;margin-top:1.4rem;">
         <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScSBGxwhL4L_mSXcnugMBsK1oesCw_7DsMmhhRkKJq5pmM-Mg/viewform?embedded=true"
                 width="100%" height="1250" frameborder="0" marginheight="0" marginwidth="0"
